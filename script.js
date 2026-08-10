@@ -36,3 +36,12 @@ function scrollToExplore() {
         });
 
 }
+loader.load('/models/heart.glb',
+    function(gltf){
+         screen.add(gltf.scene);
+    },
+    undefined,
+    function(error){
+        console.error('Error losding model:',error);
+            }
+        );
