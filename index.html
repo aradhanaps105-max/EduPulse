@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>EduAR | Learn. See. Experience.</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- 3D / AR library -->
+    <script type="module"
+        src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+    </script>
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background-glow"></div>
+
+    <!-- NAVBAR -->
+    <header>
+
+        <div class="logo">
+            <span class="logo-icon">✦</span>
+            EduAR
+        </div>
+
+        <nav>
+            <a href="#explore">Explore</a>
+            <a href="#features">Features</a>
+            <a href="#how">How it works</a>
+        </nav>
+
+        <button class="login-btn">
+            Get Started
+        </button>
+
+    </header>
+
+
+    <!-- HERO -->
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-text">
+
+                <div class="badge">
+                    ✨ AI + AUGMENTED REALITY
+                </div>
+
+                <h1>
+                    Don't just learn it.
+                    <span>Step inside it.</span>
+                </h1>
+
+                <p>
+                    Turn difficult concepts into immersive
+                    3D learning experiences using
+                    Augmented Reality and AI.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button
+                        class="primary-btn"
+                        onclick="openAR()">
+
+                        📱 Explore in AR
+
+                    </button>
+
+                    <button
+                        class="secondary-btn"
+                        onclick="scrollToExplore()">
+
+                        Explore Subjects →
+                    </button>
+
+                </div>
+
+                <div class="stats">
+
+                    <div>
+                        <strong>3D</strong>
+                        <small>Interactive Models</small>
+                    </div>
+
+                    <div>
+                        <strong>AI</strong>
+                        <small>Personal Tutor</small>
+                    </div>
+
+                    <div>
+                        <strong>AR</strong>
+                        <small>Real World Learning</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 3D MODEL -->
+            <div class="model-container">
+
+                <div class="model-glow"></div>
+
+                <div class="floating-card card-top">
+                    🫀 Human Heart
+                </div>
+
+                <model-viewer
+                    id="heartModel"
+
+                    src="models/heart.glb"
+
+                    alt="Interactive 3D Human Heart"
+
+                    camera-controls
+
+                    auto-rotate
+
+                    shadow-intensity="1"
+
+                    exposure="1"
+
+                    ar
+
+                    ar-modes="webxr scene-viewer quick-look"
+
+                    camera-orbit="0deg 75deg 2.5m"
+
+                    field-of-view="30deg">
+
+                    <button
+                        slot="ar-button"
+                        class="ar-button">
+
+                        📱 PLACE IN YOUR WORLD
+
+                    </button>
+
+                </model-viewer>
+
+
+                <div class="floating-card card-bottom">
+
+                    ↻ Rotate
+                    &nbsp;&nbsp;
+                    🔍 Zoom
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPLORE -->
+        <section id="explore" class="explore">
+
+            <div class="section-title">
+
+                <span>EXPLORE</span>
+
+                <h2>
+                    Learn by experiencing.
+                </h2>
+
+                <p>
+                    Pick a concept and bring it to life.
+                </p>
+
+            </div>
+
+
+            <div class="subject-grid">
+
+                <div class="subject-card active">
+
+                    <div class="subject-icon">
+                        🫀
+                    </div>
+
+                    <h3>Human Heart</h3>
+
+                    <p>
+                        Explore chambers,
+                        valves and blood flow.
+                    </p>
+
+                    <button onclick="openAR()">
+                        View in AR →
+                    </button>
+
+                </div>
+
+
+                <div class="subject-card">
+
+                    <div class="subject-icon">
+                        ⚛️
+                    </div>
+
+                    <h3>Molecules</h3>
+
+                    <p>
+                        Understand molecular
+                        structures in 3D.
+                    </p>
+
+                    <button>
+                        Coming Soon
+                    </button>
+
+                </div>
+
+
+                <div class="subject-card">
+
+                    <div class="subject-icon">
+                        ⚙️
+                    </div>
+
+                    <h3>Machines</h3>
+
+                    <p>
+                        Explore mechanisms
+                        interactively.
+                    </p>
+
+                    <button>
+                        Coming Soon
+                    </button>
+
+                </div>
+
+
+                <div class="subject-card">
+
+                    <div class="subject-icon">
+                        ⚡
+                    </div>
+
+                    <h3>Physics</h3>
+
+                    <p>
+                        Visualize difficult
+                        physics concepts.
+                    </p>
+
+                    <button>
+                        Coming Soon
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+        <section id="features" class="features">
+
+            <div class="feature">
+
+                <div class="feature-number">
+                    01
+                </div>
+
+                <h3>Augmented Reality</h3>
+
+                <p>
+                    Place interactive 3D models
+                    directly into your surroundings.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-number">
+                    02
+                </div>
+
+                <h3>AI Tutor</h3>
+
+                <p>
+                    Ask questions and receive
+                    simple explanations.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-number">
+                    03
+                </div>
+
+                <h3>Interactive Learning</h3>
+
+                <p>
+                    Rotate, zoom and explore
+                    concepts at your own pace.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-number">
+                    04
+                </div>
+
+                <h3>Smart Quizzes</h3>
+
+                <p>
+                    Test your understanding and
+                    track your progress.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOW IT WORKS -->
+
+        <section id="how" class="how">
+
+            <div class="section-title">
+
+                <span>HOW IT WORKS</span>
+
+                <h2>
+                    From textbook to reality.
+                </h2>
+
+            </div>
+
+
+            <div class="steps">
+
+                <div class="step">
+                    <b>01</b>
+                    <h3>Scan</h3>
+                    <p>Scan a topic or marker.</p>
+                </div>
+
+                <div class="step">
+                    <b>02</b>
+                    <h3>Load</h3>
+                    <p>Load the 3D model.</p>
+                </div>
+
+                <div class="step">
+                    <b>03</b>
+                    <h3>Place</h3>
+                    <p>Place it in your world.</p>
+                </div>
+
+                <div class="step">
+                    <b>04</b>
+                    <h3>Explore</h3>
+                    <p>Rotate, zoom and interact.</p>
+                </div>
+
+                <div class="step">
+                    <b>05</b>
+                    <h3>Learn</h3>
+                    <p>Ask AI and take a quiz.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <footer>
+
+        <div class="logo">
+            ✦ EduAR
+        </div>
+
+        <p>
+            Learn it. See it. Experience it.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
